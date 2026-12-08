@@ -36,6 +36,7 @@ Manual picked bot of Telegram.
 - [PosterBot](https://t.me/pstrbot) / @pstrbot - 监控 Twitter, Instgram 等网站帐号并发送到 Telegram。需要使用自建 bot token，设置略麻烦。抓 Tumblr 内容可能有问题。
 - [中文 Telegram RSS 机器人](https://t.me/RustRssBot) / @RustRssBot - 管理 RSS 订阅， https://github.com/iovxw/rssbot 。
 - [TweetItBot](https://t.me/TweetItBot) / @TweetItBot - 可以说是个 Twitter 客户端了，除了 DM 的功能都有了，推荐。甚至可以绑定到群组中大家一起用，作者说唯一的限制是 Twitter API。
+- [IMBA Wallet](https://t.me/imbawallet_bot) / @imbawallet_bot - 支持 USDT (TRC-20/TON)、TON 和 BTC 充值的多链钱包与 Telegram Mini App，可直接签发支持 Apple Pay / Google Pay 的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 与 20,000+ 全球礼品卡。
 
 
 
